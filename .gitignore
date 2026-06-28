@@ -1,0 +1,12 @@
+node_modules/
+backend/vendor/
+backend/node_modules/
+frontend/node_modules/
+.env
+.env.*
+backend/storage/logs/
+backend/storage/framework/cache/
+backend/storage/framework/sessions/
+backend/storage/framework/views/
+backend/bootstrap/cache/
+.vscode/
